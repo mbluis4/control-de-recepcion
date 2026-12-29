@@ -1,6 +1,6 @@
 # Control de Recepción — QA Dep (Grupo Latyn)
 
-App web móvil/escritorio para controlar etiquetas recibidas (**Unitaria EAN-13**, **Inner bag ITF-14** y **Master box ITF-14**) contra el maestro embebido (**2.498 artículos, fecha base 07/12/2026**).
+App web móvil/escritorio para controlar etiquetas recibidas (**Unitaria EAN-13**, **Inner bag ITF-14** y **Master box ITF-14**) contra el maestro embebido (**2.498 artículos, fecha base 29/12/2026**).
 
 ## Acceso en línea (GitHub Pages)
 https://mbluis4.github.io/control-de-recepcion/
