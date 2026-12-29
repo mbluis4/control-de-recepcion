@@ -6,7 +6,7 @@ App web móvil/escritorio para controlar etiquetas recibidas (**Unitaria EAN-13*
 https://mbluis4.github.io/control-de-recepcion/
 
 ## Funcionalidades principales
-- Escaneo de códigos de barras EAN-13 e ITF-14 desde foto de cámara o ingreso manual.
+- Escaneo en vivo de códigos de barras EAN-13 e ITF-14 con cámara trasera (enfoque automático, linterna, zoom y lectura automática), más respaldo por foto o ingreso manual.
 - Validación de cantidad y texto (**Coincide / No coincide**), detección de códigos duplicados en el maestro, prevención de lecturas duplicadas y soporte para filas **Sin artículo**.
 - Campos de cabecera **OCE / proveedor**, **Responsable (Controló)**, **Fecha** y opción **Este control no lleva etiqueta unitaria**.
 - Edición de cantidades Inner / Master solo para el control en curso y observaciones por etiqueta y generales.
